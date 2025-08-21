@@ -1,0 +1,16 @@
+p{
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: rgba(255, 0, 68, 0.961);
+}
+ .tip-box {
+      border-left: 5px solid orange; /* viền màu cam bên trái */
+      background-color: #fff8dc;     /* nền vàng nhạt */
+      padding: 10px 15px;
+      margin: 10px 0;
+      font-family: Arial, sans-serif;
+    }
+    .tip-box strong {
+      color: orange; /* chữ "Tip:" màu cam */
+    }
